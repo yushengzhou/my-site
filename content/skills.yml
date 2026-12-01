@@ -1,31 +1,42 @@
-# content/skills.yml — the complete skill vocabulary. Owner: A.
-#
-# This list is closed: every skill id used in content/projects/*.yml must appear here.
-# id:       lowercase, hyphenated, no spaces. Never change an id once a project uses it.
-# label:    what a human reads.
-# category: language | method | tool | domain | soft
-#
-# Write the ids yourself from the CV. Then ask your agent to look for variants it has
-# merged (e.g. "Python", "python", "Python (advanced)") and check you agree.
-
-- id: python
-  label: Python
-  category: language
-
 - id: r
   label: R
   category: language
-
-- id: statistics
-  label: Statistics
+- id: python
+  label: Python
+  category: language
+- id: data-science
+  label: Data science
   category: method
-
+- id: large-scale-database-analysis
+  label: Large-scale database analysis
+  category: method
+- id: geospatial-epidemiology
+  label: Geospatial epidemiology
+  category: method
 - id: gis
   label: GIS
   category: tool
-
-- id: science-communication
-  label: Science communication
+- id: mixed-methods
+  label: Mixed-method study design
+  category: method
+- id: intersectional-analysis
+  label: Intersectional analysis (SGBA+)
+  category: method
+- id: knowledge-translation
+  label: Knowledge translation and communication
   category: soft
-
-# TODO: replace all of the above with your own list.
+- id: qualitative-participatory-methods
+  label: Qualitative and participatory methods
+  category: method
+- id: environmental-epidemiology
+  label: Environmental epidemiology
+  category: domain
+- id: cardiovascular-health
+  label: Cardiovascular health
+  category: domain
+- id: epidemiology
+  label: Epidemiology
+  category: domain
+- id: delphi-methodology
+  label: Delphi methodology
+  category: method

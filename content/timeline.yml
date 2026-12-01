@@ -1,32 +1,49 @@
-# content/timeline.yml — education and employment. Owner: A.
-#
-# kind:  "education" or "employment"
-# start/end: "YYYY-MM" or "YYYY".   end: null  means ongoing ("present").
-# The order in this file is the order on the page: newest first.
-
-- kind: education
-  role: TODO PhD in ...
-  org: TODO University
-  start: "2021-09"
-  end: null
-  place: TODO City
-  url: null
-  note: TODO one line, or null
-
 - kind: employment
-  role: TODO Research Assistant
-  org: TODO Institute
-  start: "2020-03"
-  end: "2021-08"
-  place: TODO City
+  role: Post-Doctoral Fellow
+  org: Cardiovascular Prevention and Rehabilitation Program, KITE | Toronto Rehab | University
+    Health Network (UHN)
+  start: 2025-10
+  end: null
+  place: Toronto, Canada
   url: null
   note: null
-
+- kind: employment
+  role: Post-Doctoral Fellow
+  org: The Research Institute of the McGill University Health Centre
+  start: 2023-01
+  end: 2025-10
+  place: Montréal, Canada
+  url: null
+  note: null
+- kind: employment
+  role: Graduate Researcher
+  org: Hannover Medical School
+  start: '2021'
+  end: '2022'
+  place: Hannover, Germany
+  url: null
+  note: null
 - kind: education
-  role: TODO MSc in ...
-  org: TODO University
-  start: "2018-09"
-  end: "2020-02"
-  place: TODO City
+  role: Ph.D. Public Health
+  org: Hannover Medical School
+  start: 2016-12
+  end: 2021-10
+  place: Hannover, Germany
+  url: null
+  note: null
+- kind: education
+  role: M.Sc. in Public Health
+  org: University of Queensland
+  start: 2013-09
+  end: 2015-07
+  place: Brisbane, Australia
+  url: null
+  note: null
+- kind: education
+  role: B.S. in Chinese Medicine
+  org: Zhejiang Chinese Medicine University
+  start: 2008-09
+  end: 2013-07
+  place: Hangzhou, China
   url: null
   note: null

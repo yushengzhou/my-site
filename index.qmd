@@ -1,11 +1,11 @@
 ---
-title: "TODO your name"
+title: "Yusheng Zhou"
 ---
 
 <!-- Placeholder page. Owner: B — replace this whole file.
      Read build/site-data.json (or examples/sample-data.json while you wait for A). -->
 
-**TODO** one paragraph about who you are and what you work on.
+Yusheng Zhou is an environmental epidemiologist and planetary health researcher specializing in the clinical impacts of natural environments and nature-based solutions. His work quantifies how built-environment factors such as extreme heat, urban forests and green space relate to health outcomes using large-scale administrative data including UK Biobank and CLSA. He is currently co-leading national initiatives to integrate environmental health counseling into routine cardiac rehabilitation.
 
 ::: {#skill-graph}
 <!-- drawn by C's assets/js/graph.js -->

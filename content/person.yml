@@ -1,12 +1,7 @@
-# content/person.yml — whom the site is about. Owner: A.
-# Replace every TODO. Links are free-form: any key you like, URL as value.
-
-name: TODO your full name, as you want it on the site
-affiliation: TODO department, university
-email: TODO you@university.edu
-
+name: Yusheng Zhou
+affiliation: Cardiovascular Prevention and Rehabilitation Program, KITE | Toronto Rehab |
+  University Health Network (UHN)
+email: yushengzhou29@hotmail.com
 links:
-  orcid: TODO https://orcid.org/0000-...
-  github: TODO https://github.com/...
-  scholar: TODO https://scholar.google.com/citations?user=... # manual, there is no API
-  linkedin: TODO https://www.linkedin.com/in/...
+  orcid: https://orcid.org/0009-0003-6736-6496
+  linkedin: https://www.linkedin.com/in/yusheng-zhou-4a4a16aa/

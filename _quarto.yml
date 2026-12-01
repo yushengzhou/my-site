@@ -8,7 +8,7 @@ project:
     - "projects/*.qmd"
 
 website:
-  title: "TODO your name"
+  title: "Yusheng Zhou"
   navbar:
     left:
       # Projects and Skills pages are built by person B, after this template was made:
