@@ -1,0 +1,210 @@
+/* Design tokens. Owner: B. Everything visual starts here.
+   Change a value once, here, and the whole site follows. */
+
+:root {
+  --ink: #1c1c1e;
+  --ink-soft: #55555a;
+  --paper: #ffffff;
+  --paper-alt: #f6f6f4;
+  --rule: #e2e2de;
+  --accent: #2f6f6a;
+
+  --category-language: #2f6f6a;
+  --category-method: #7a5ea8;
+  --category-tool: #b06a2c;
+  --category-domain: #3a6ea5;
+  --category-soft: #8a8a8a;
+
+  --step-0: 0.95rem;
+  --step-1: 1.15rem;
+  --step-2: 1.5rem;
+  --step-3: 2rem;
+
+  --space-1: 0.5rem;
+  --space-2: 1rem;
+  --space-3: 2rem;
+  --space-4: 4rem;
+
+  --radius: 6px;
+  --content-width: 46rem;
+}
+
+/* Motion: every animation must respect this. */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    transition-duration: 0.001ms !important;
+  }
+}
+
+body {
+  color: var(--ink);
+  background: var(--paper);
+}
+
+/* Placeholder for the components B will add: .timeline, .skill-graph, .artifact-grid,
+   .project-card. Keep them in this file so they stay consistent. */
+
+/* ---------------------------------------------------------------- timeline --
+   Drawn by timeline.qmd from build/site-data.json. Two views of the same data:
+   a small chart on the left-to-right axis of time (overlapping entries get their
+   own lane, so nothing is hidden), and the full list below it.
+   Colours come from the tokens above; kind and category share them on purpose. */
+
+/* The chart */
+.timeline-chart-wrap {
+  margin: var(--space-3) 0 var(--space-1);
+  overflow-x: auto; /* on a phone the bars scroll sideways instead of squashing */
+}
+
+.timeline-chart {
+  min-width: 32rem;
+}
+
+.timeline-lane {
+  position: relative;
+  height: 2.2rem;
+}
+
+.timeline-bar {
+  position: absolute;
+  top: 0.25rem;
+  height: 1.7rem;
+  padding: 0 var(--space-1);
+  border-radius: var(--radius);
+  color: var(--paper);
+  font-size: 0.75rem;
+  line-height: 1.7rem;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.timeline-bar--education {
+  background: var(--category-domain);
+}
+
+.timeline-bar--employment {
+  background: var(--accent);
+}
+
+.timeline-legend {
+  display: flex;
+  gap: var(--space-2);
+  margin: var(--space-1) 0 0;
+  color: var(--ink-soft);
+  font-size: 0.8rem;
+}
+
+.timeline-legend-item::before {
+  content: "";
+  display: inline-block;
+  width: 0.7rem;
+  height: 0.7rem;
+  margin-right: 0.35rem;
+  border-radius: 2px;
+  vertical-align: -1px;
+}
+
+.timeline-legend-item--education::before {
+  background: var(--category-domain);
+}
+
+.timeline-legend-item--employment::before {
+  background: var(--accent);
+}
+
+/* The list */
+.timeline {
+  margin: var(--space-3) 0 0;
+  padding: 0 0 0 var(--space-2);
+  list-style: none;
+  border-left: 2px solid var(--rule);
+}
+
+.timeline > li {
+  position: relative;
+  padding-bottom: var(--space-3);
+}
+
+.timeline > li::before {
+  content: "";
+  position: absolute;
+  top: 0.45rem;
+  left: calc(-1 * var(--space-2) - 0.32rem);
+  width: 0.6rem;
+  height: 0.6rem;
+  border-radius: 50%;
+  background: var(--accent);
+  box-shadow: 0 0 0 3px var(--paper);
+}
+
+.timeline-entry {
+  display: grid;
+  grid-template-columns: 9rem 1fr;
+  gap: var(--space-2);
+}
+
+.timeline-dates {
+  color: var(--ink-soft);
+  font-size: var(--step-0);
+  font-variant-numeric: tabular-nums; /* dates line up */
+  margin: 0;
+}
+
+.timeline-body p {
+  margin: 0;
+}
+
+.timeline-kind {
+  display: inline-block;
+  margin-bottom: 0.15rem;
+  color: var(--ink-soft);
+  font-size: 0.7rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.timeline-role {
+  margin: 0;
+  font-size: var(--step-1);
+  font-weight: 600;
+}
+
+.timeline-org {
+  color: var(--ink-soft);
+}
+
+.timeline-place,
+.timeline-note {
+  color: var(--ink-soft);
+  font-size: var(--step-0);
+}
+
+.timeline-note {
+  margin-top: 0.35rem;
+  color: var(--ink);
+}
+
+@media (max-width: 34rem) {
+  .timeline-entry {
+    grid-template-columns: 1fr;
+    gap: 0.15rem;
+  }
+}
+
+/* On paper the chart keeps its colours, and no entry is split across pages. */
+@media print {
+  .timeline-bar {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .timeline > li {
+    break-inside: avoid;
+  }
+
+  .timeline {
+    margin-top: var(--space-2);
+  }
+}

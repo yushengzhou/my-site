@@ -1,0 +1,31 @@
+# Site build configuration. Owner: B. Do not edit if you are A or C.
+
+project:
+  type: website
+  output-dir: _site
+  render:
+    - "*.qmd"
+    - "projects/*.qmd"
+
+website:
+  title: "TODO your name"
+  navbar:
+    left:
+      # Projects and Skills pages are built by person B, after this template was made:
+      # until they exist, a link to them in every generated site would be a 404.
+      - text: Timeline
+        href: timeline.qmd
+    right:
+      - icon: github
+        href: https://github.com/
+
+format:
+  html:
+    theme: cosmo
+    css: assets/css/theme.css
+    toc: false
+    smooth-scroll: true
+    link-external-newwindow: true
+
+# Design tokens live in assets/css/theme.css. Change colour and spacing there, not in
+# individual pages, or the three of us will produce three different sites.

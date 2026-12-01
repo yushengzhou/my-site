@@ -1,0 +1,14 @@
+---
+title: "TODO your name"
+---
+
+<!-- Placeholder page. Owner: B — replace this whole file.
+     Read build/site-data.json (or examples/sample-data.json while you wait for A). -->
+
+**TODO** one paragraph about who you are and what you work on.
+
+::: {#skill-graph}
+<!-- drawn by C's assets/js/graph.js -->
+:::
+
+See also [the timeline](timeline.qmd) and [the projects](projects/index.qmd).
